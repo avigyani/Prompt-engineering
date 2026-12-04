@@ -37,3 +37,26 @@
 - Are the free prompts really free? Yes — all 30 are free forever, no account needed.
 - How do I get the advanced course? Pay ₹49 via UPI, send the UTR via the form, and the reader link is emailed within 24 hours.
 - What is token efficiency? Writing shorter prompts that cost fewer tokens and produce better output.
+
+## People also ask (from real searches — full answers in the home page FAQ)
+
+- How do I write a good AI prompt? Give the AI a role, a clear task, the context and the format you want back (the RTCF framework, Module 1).
+- How do I learn prompt engineering from scratch? Copy good prompts, change one thing at a time, learn RTCF, practise daily; 30 free prompts to start, 7-module course to go pro. Course is taught in English.
+- What is the roadmap to become an AI prompt engineer? Master clear prompting, then prompting for real work (coding, complex problems, token saving), then build a personal prompt library (Modules 1–7).
+- What are the 7 types of AI prompts? Instruction, role, few-shot, chain-of-thought, zero-shot, question and creative prompts; the course teaches the techniques behind them, not a fixed list.
+- What are the 5 Ps of prompting? Purpose, Persona, Prompt, Provide context, Polish — a general checklist; the course teaches the same ideas as RTCF.
+- How do I write AI prompts for images and photos? Subject, style, lighting, composition — plus quality words like '4K' last; 5 image prompts are free in the library.
+- Can I sell AI prompts and make money? Yes, on Etsy, Fiverr and Gumroad; earnings vary. The course teaches writing prompts, not selling them.
+- Are AI prompts copyrightable? Are my prompts private? Short prompts are usually not copyrightable; privacy depends on the tool — never paste secrets into a prompt.
+- What is prompt injection? Hidden instructions in web pages or files that make an AI follow orders it was never given; never let AI act on untrusted content unchecked.
+- Will prompt engineering replace coding? For many everyday tasks, yes; but someone must still check, fix and design what AI builds (Module 2).
+- Will AI replace prompt engineers? Judging answers, fixing prompts and designing workflows is still human work; prompting is becoming a skill every role needs.
+- Should I learn prompt engineering? Yes if you use AI for work or study — days to learn the basics; free library to try, full course ₹49.
+- How long should an AI prompt be? As short as possible while specific — usually 2 to 5 sentences (Module 4 compression techniques).
+- Are there prompt engineering classes near me? No physical classes — the course is fully online, browser-only, ₹49 once.
+- Where can I get good AI prompts for free? The free library here: 30 copy-paste prompts, free forever.
+- What is the difference between AI, machine learning and deep learning? AI is the broad idea; machine learning learns patterns from data; deep learning is ML with large multi-layer neural networks.
+- What is a learning rate in AI? A training setting controlling step size; it matters to model trainers, never to prompt users.
+- What are learning agents in AI? AI systems that perceive, act and improve from results; Module 6 teaches prompt chaining, the simpler cousin.
+- What is prompting in education? Giving AI instructions to teach, quiz or explain at a chosen level; study prompts are free in the library.
+- Is learning AI hard with no technical background? No — using AI is a language skill; the course starts from zero.
